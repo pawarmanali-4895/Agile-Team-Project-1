@@ -1,4 +1,4 @@
-# Agile-Team-Project
+# Agile-Team-Project-1
 ## Mini project for Agile practical
 This project is developed as part of an Agile practical assignment to understand team collabration and version control.
 ## Team Members
